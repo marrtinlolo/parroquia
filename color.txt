@@ -9,12 +9,12 @@
 # 3 = Blanco
 # 4 = Rojo
 # 5 = Rosa
-COLOR=2
+COLOR=5
 
 # CORONA:
 # 0 = Ocultar corona
 # 1 = Mostrar corona
-CORONA=1
+CORONA=0
 
 # VELAS:
 # 0 = Ninguna encendida
@@ -22,19 +22,18 @@ CORONA=1
 # 2 = Dos encendidas
 # 3 = Tres encendidas
 # 4 = Cuatro encendidas
-VELAS=0
+VELAS=4
 
 # TÍTULO:
 # Escribe aquí el texto que quieras mostrar
-TITULO=Avisos parroquiales
+TITULO=Avisos 
 
 # SUBTÍTULO:
 # Elige uno de estos textos:
 # Tiempo ordinario
 # Cuaresma
 # Adviento
-# Triduo
-# Pascual
+# Triduo Pascual
 # Navidad
 # Pascua
-SUBTITULO=Adviento
+SUBTITULO=triffuo
