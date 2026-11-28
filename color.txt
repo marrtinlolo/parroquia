@@ -9,7 +9,7 @@
 # 3 = Blanco
 # 4 = Rojo
 # 5 = Rosa
-COLOR=5
+COLOR=1
 
 # CORONA:
 # 0 = Ocultar corona
