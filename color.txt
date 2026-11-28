@@ -1,0 +1,40 @@
+
+# ==========================================
+# CONFIGURACIÓN DE LA PÁGINA PARROQUIAL
+# ==========================================
+
+# COLOR:
+# 1 = Verde
+# 2 = Morado
+# 3 = Blanco
+# 4 = Rojo
+# 5 = Rosa
+COLOR=2
+
+# CORONA:
+# 0 = Ocultar corona
+# 1 = Mostrar corona
+CORONA=1
+
+# VELAS:
+# 0 = Ninguna encendida
+# 1 = Una encendida
+# 2 = Dos encendidas
+# 3 = Tres encendidas
+# 4 = Cuatro encendidas
+VELAS=0
+
+# TÍTULO:
+# Escribe aquí el texto que quieras mostrar
+TITULO=Avisos parroquiales
+
+# SUBTÍTULO:
+# Elige uno de estos textos:
+# Tiempo ordinario
+# Cuaresma
+# Adviento
+# Triduo
+# Pascual
+# Navidad
+# Pascua
+SUBTITULO=Adviento
