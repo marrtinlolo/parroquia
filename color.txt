@@ -36,6 +36,6 @@
 # CONFIGURACION ACTUAL:
 # ==========================================
 
-COLOR=3
+COLOR=4
 CORONA=0
 VELAS=1
