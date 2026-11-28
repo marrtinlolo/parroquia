@@ -26,7 +26,7 @@ VELAS=4
 
 # TÍTULO:
 # Escribe aquí el texto que quieras mostrar
-TITULO=Avisos 
+TITULO=Avisos pol
 
 # SUBTÍTULO:
 # Elige uno de estos textos:
@@ -36,4 +36,4 @@ TITULO=Avisos
 # Triduo Pascual
 # Navidad
 # Pascua
-SUBTITULO=triffuo
+SUBTITULO=Cuaresma
