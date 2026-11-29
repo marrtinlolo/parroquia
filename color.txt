@@ -1,6 +1,6 @@
 
 # COLOR: 1 verde, 2 morado, 3 blanco/gris, 4 rojo, 5 rosa
-COLOR=2
+COLOR=1
 
 # Título y subtítulo: se puede escribir cualquier texto
 TITULO=p
