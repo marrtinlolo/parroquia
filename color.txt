@@ -1,6 +1,6 @@
 
 # COLOR: 1 verde, 2 morado, 3 blanco/gris, 4 rojo, 5 rosa
-COLOR=3
+COLOR=4
 
 # Título y subtítulo: se puede escribir cualquier texto
 TITULO=22))4433
@@ -17,4 +17,4 @@ SUBTITULO=733:3
 DIBUJO=1
 
 # VELAS: número de velas encendidas (de 0 a 4)
-VELAS=2
+VELAS=1
