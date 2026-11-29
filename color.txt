@@ -33,7 +33,7 @@ SUBTITULO=II Dode Adddff
 # 6 = Medalla Milagrosa clasica
 
 
-DIBUJO=4
+DIBUJO=5
 
 
 # NUMERO DE VELAS ENCENDIDAS
