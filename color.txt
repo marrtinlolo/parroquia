@@ -14,10 +14,10 @@ COLOR=1
 
 
 # TITULO PRINCIPAL (puedes escribir lo que quieras)
-TITULO=Avisos parroq
+TITULO=Avisos parroqdddd
 
 # SUBTITULO (texto completamente libre)
-SUBTITULO=II Dode Ad
+SUBTITULO=II Dode Adddff
 
 
 # ==========================================
@@ -33,7 +33,7 @@ SUBTITULO=II Dode Ad
 # 6 = Medalla Milagrosa clasica
 
 
-DIBUJO=3
+DIBUJO=4
 
 
 # NUMERO DE VELAS ENCENDIDAS
