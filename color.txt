@@ -10,14 +10,14 @@
 # 4 = Rojo
 # 5 = Rosa
 
-COLOR=4
+COLOR=1
 
 
 # TITULO PRINCIPAL (puedes escribir lo que quieras)
 TITULO=Avisos parroq
 
 # SUBTITULO (texto completamente libre)
-SUBTITULO=II Dode Adviento
+SUBTITULO=II Dode Ad
 
 
 # ==========================================
@@ -33,7 +33,7 @@ SUBTITULO=II Dode Adviento
 # 6 = Medalla Milagrosa clasica
 
 
-DIBUJO=2
+DIBUJO=3
 
 
 # NUMERO DE VELAS ENCENDIDAS
@@ -44,4 +44,4 @@ DIBUJO=2
 # 3 = Tres velas
 # 4 = Las cuatro velas
 
-VELAS=2
+VELAS=1
