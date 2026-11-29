@@ -1,6 +1,6 @@
 
 # COLOR: 1 verde, 2 morado, 3 blanco/gris, 4 rojo, 5 rosa
-COLOR=1
+COLOR=2
 
 # Título y subtítulo: se puede escribir cualquier texto
 TITULO=22))
@@ -14,7 +14,7 @@ SUBTITULO=7
 # 4 sepulcro vacío
 # 5 paloma del Espíritu Santo
 # 6 medalla Milagrosa
-DIBUJO=0
+DIBUJO=1
 
 # VELAS: número de velas encendidas (de 0 a 4)
 VELAS=4
