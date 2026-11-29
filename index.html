@@ -1,0 +1,746 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parroquiales</title>
+
+<style>
+:root {
+  --color-principal: #267343;
+  --color-fondo: #f3f7f3;
+  --color-tarjeta: #ffffff;
+  --color-texto: #202820;
+  --color-secundario: #e4eee5;
+  --tamano-base: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 18px;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--tamano-base);
+  line-height: 1.6;
+  transition: font-size 0.2s, background 0.3s, color 0.3s;
+}
+
+.contenedor {
+  max-width: 900px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  padding: 24px 12px 18px;
+}
+
+h1 {
+  font-size: clamp(1.7em, 5vw, 2.4em);
+  line-height: 1.2;
+  margin: 0 0 10px;
+  color: var(--color-principal);
+}
+
+#subtitulo {
+  font-size: 1.15em;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* BOTONES DE TAMAÑO */
+
+.controles-letra {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px auto 24px;
+}
+
+.controles-letra button {
+  min-width: 46px;
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid var(--color-principal);
+  border-radius: 10px;
+  background: var(--color-tarjeta);
+  color: var(--color-principal);
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.controles-letra button:hover {
+  background: var(--color-secundario);
+}
+
+.controles-letra button:active {
+  transform: scale(0.96);
+}
+
+#indicador-letra {
+  font-size: 0.8em;
+  min-width: 54px;
+  text-align: center;
+}
+
+/* ILUSTRACIÓN */
+
+#ilustracion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5px auto 24px;
+  width: 100%;
+}
+
+#ilustracion svg,
+#ilustracion img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+}
+
+#ilustracion svg {
+  overflow: visible;
+}
+
+/* ETIQUETAS DE LAS VELAS */
+
+.rotulo {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: calc(var(--tamano-base) * 0.9);
+  font-weight: bold;
+  fill: var(--color-texto);
+}
+
+/* SECCIONES */
+
+.seccion {
+  background: var(--color-tarjeta);
+  border-radius: 15px;
+  padding: 18px 20px;
+  margin: 18px 0;
+  box-shadow: 0 2px 9px rgba(0,0,0,0.07);
+  border-top: 5px solid var(--color-principal);
+}
+
+.seccion h2 {
+  color: var(--color-principal);
+  font-size: 1.2em;
+  line-height: 1.3;
+  margin: 0 0 14px;
+}
+
+.texto-scrollable {
+  font-size: 1em;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.texto-scrollable p {
+  margin: 0 0 12px;
+}
+
+.texto-scrollable p:last-child {
+  margin-bottom: 0;
+}
+
+.texto-scrollable ul,
+.texto-scrollable ol {
+  padding-left: 1.5em;
+}
+
+.texto-scrollable h3 {
+  font-size: 1.08em;
+  color: var(--color-principal);
+}
+
+.texto-scrollable strong {
+  font-weight: bold;
+}
+
+/* FECHA */
+
+.fecha-actualizacion {
+  text-align: center;
+  font-size: 0.85em;
+  opacity: 0.8;
+  margin: 22px 0;
+}
+
+/* PIE */
+
+footer {
+  text-align: center;
+  font-size: 0.8em;
+  padding: 18px 0 10px;
+  opacity: 0.75;
+}
+
+/* MÓVILES */
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  header {
+    padding: 18px 5px 10px;
+  }
+
+  .seccion {
+    padding: 15px;
+    margin: 14px 0;
+  }
+
+  #ilustracion svg,
+  #ilustracion img {
+    max-width: 240px;
+    max-height: 210px;
+  }
+
+  .controles-letra {
+    gap: 6px;
+  }
+
+  .controles-letra button {
+    min-width: 42px;
+    min-height: 42px;
+    padding: 5px 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="contenedor">
+
+<header>
+  <h1 id="titulo">Parroquiales</h1>
+  <p id="subtitulo">Información parroquial</p>
+</header>
+
+<!-- SOLO TRES BOTONES -->
+<div class="controles-letra" aria-label="Controles del tamaño de letra">
+  <button onclick="letraMenos()" aria-label="Reducir letra">A−</button>
+  <button onclick="letraNormal()" aria-label="Tamaño normal">A</button>
+  <button onclick="letraMas()" aria-label="Aumentar letra">A+</button>
+  <span id="indicador-letra">18 px</span>
+</div>
+
+<div id="ilustracion"></div>
+
+<section class="seccion">
+  <h2>Horarios</h2>
+  <div id="horarios" class="texto-scrollable">Cargando...</div>
+</section>
+
+<section class="seccion">
+  <h2>Lecturas</h2>
+  <div id="lecturas" class="texto-scrollable">Cargando...</div>
+</section>
+
+<section class="seccion">
+  <h2>Aviso uno</h2>
+  <div id="aviso1" class="texto-scrollable">Cargando...</div>
+</section>
+
+<section class="seccion">
+  <h2>Aviso dos</h2>
+  <div id="aviso2" class="texto-scrollable">Cargando...</div>
+</section>
+
+<section class="seccion">
+  <h2>Aviso tres</h2>
+  <div id="aviso3" class="texto-scrollable">Cargando...</div>
+</section>
+
+<div class="fecha-actualizacion" id="fecha"></div>
+
+<footer>
+  Página parroquial
+</footer>
+
+</div>
+
+<script>
+/* =========================================
+   SIETE NIVELES DE TAMAÑO DE LETRA
+   ========================================= */
+
+const tamanosLetra = [12, 14, 16, 18, 20, 23, 26];
+let nivelLetra = 3;
+
+function aplicarTamanoLetra() {
+  const tamano = tamanosLetra[nivelLetra];
+
+  document.documentElement.style.setProperty(
+    "--tamano-base",
+    tamano + "px"
+  );
+
+  document.getElementById("indicador-letra").textContent =
+    tamano + " px";
+}
+
+function cambiarNivel(cantidad) {
+  nivelLetra = Math.max(
+    0,
+    Math.min(tamanosLetra.length - 1, nivelLetra + cantidad)
+  );
+
+  aplicarTamanoLetra();
+}
+
+function letraMenos() {
+  cambiarNivel(-1);
+}
+
+function letraNormal() {
+  nivelLetra = 3;
+  aplicarTamanoLetra();
+}
+
+function letraMas() {
+  cambiarNivel(1);
+}
+
+aplicarTamanoLetra();
+
+
+/* =========================================
+   COLORES LITÚRGICOS
+   ========================================= */
+
+const colores = {
+  1: {
+    principal: "#267343",
+    fondo: "#f3f7f3",
+    secundario: "#e4eee5",
+    texto: "#202820"
+  },
+  2: {
+    principal: "#75438c",
+    fondo: "#f7f2fa",
+    secundario: "#eadcf1",
+    texto: "#302438"
+  },
+  3: {
+    principal: "#9b8b65",
+    fondo: "#f8f7f3",
+    secundario: "#ece8dc",
+    texto: "#33312a"
+  },
+  4: {
+    principal: "#a83232",
+    fondo: "#fbf3f3",
+    secundario: "#f0dddd",
+    texto: "#332424"
+  },
+  5: {
+    principal: "#d68a9c",
+    fondo: "#fff6f8",
+    secundario: "#f6e1e7",
+    texto: "#3b2930"
+  }
+};
+
+function aplicarColor(numero) {
+  const color = colores[numero] || colores[1];
+
+  document.documentElement.style.setProperty(
+    "--color-principal", color.principal
+  );
+  document.documentElement.style.setProperty(
+    "--color-fondo", color.fondo
+  );
+  document.documentElement.style.setProperty(
+    "--color-secundario", color.secundario
+  );
+  document.documentElement.style.setProperty(
+    "--color-texto", color.texto
+  );
+}
+
+
+/* =========================================
+   CONFIGURACIÓN color.txt
+   ========================================= */
+
+async function cargarConfiguracion() {
+  try {
+    const respuesta = await fetch("color.txt?v=" + Date.now());
+
+    if (!respuesta.ok) {
+      throw new Error("No se pudo cargar color.txt");
+    }
+
+    const contenido = await respuesta.text();
+    const configuracion = {};
+
+    contenido.split(/\r?\n/).forEach(linea => {
+      linea = linea.trim();
+
+      if (!linea || linea.startsWith("#")) return;
+
+      const partes = linea.split("=");
+      const clave = partes.shift().trim();
+      const valor = partes.join("=").trim();
+
+      configuracion[clave] = valor;
+    });
+
+    const color = parseInt(configuracion.COLOR || "1", 10);
+    const dibujo = parseInt(configuracion.DIBUJO || "0", 10);
+    const velas = parseInt(configuracion.VELAS || "0", 10);
+
+    aplicarColor(color);
+
+    if (configuracion.TITULO) {
+      document.getElementById("titulo").textContent =
+        configuracion.TITULO;
+    }
+
+    if (configuracion.SUBTITULO) {
+      document.getElementById("subtitulo").textContent =
+        configuracion.SUBTITULO;
+    }
+
+    mostrarDibujo(dibujo, velas);
+
+  } catch (error) {
+    console.error(error);
+    aplicarColor(1);
+    mostrarDibujo(0, 0);
+  }
+}
+
+
+/* =========================================
+   DIBUJOS CONFIGURABLES
+   ========================================= */
+
+function mostrarDibujo(numero, velasEncendidas) {
+  const contenedor = document.getElementById("ilustracion");
+
+  contenedor.innerHTML = "";
+
+  switch (numero) {
+
+    case 0:
+      break;
+
+    case 1:
+      contenedor.innerHTML = crearCorona(velasEncendidas);
+      break;
+
+    case 2:
+      contenedor.innerHTML = crearEstrella();
+      break;
+
+    case 3:
+      contenedor.innerHTML = crearCruz();
+      break;
+
+    case 4:
+      contenedor.innerHTML = crearSepulcro();
+      break;
+
+    case 5: {
+      const img = document.createElement("img");
+      img.src = "paloma.png";
+      img.alt = "Paloma del Espíritu Santo";
+      contenedor.appendChild(img);
+      break;
+    }
+
+    case 6: {
+      const img = document.createElement("img");
+      img.src = "medalla.png";
+      img.alt = "Medalla Milagrosa";
+      contenedor.appendChild(img);
+      break;
+    }
+
+    default:
+      break;
+  }
+}
+
+
+/* =========================================
+   CORONA DE ADVIENTO Y CUATRO VELAS
+   ========================================= */
+
+function crearCorona(velasEncendidas) {
+  const velas = Math.max(0, Math.min(4, velasEncendidas));
+
+  const posiciones = [
+    { x: 70,  y: 116, label: "Esperanza", color: "#6844a0" },
+    { x: 145, y: 65,  label: "Conversión y paz", color: "#6844a0" },
+    { x: 220, y: 116, label: "Alegría", color: "#d98a9c" },
+    { x: 145, y: 170, label: "Amor", color: "#6844a0" }
+  ];
+
+  let svg = `
+  <svg viewBox="0 0 300 290" xmlns="http://www.w3.org/2000/svg">
+
+    <ellipse cx="145" cy="135" rx="92" ry="76"
+      fill="none" stroke="#28663b" stroke-width="26"/>
+
+    <ellipse cx="145" cy="135" rx="92" ry="76"
+      fill="none" stroke="#3b854e" stroke-width="12"
+      stroke-dasharray="14 12"/>
+
+    <g fill="#367d45">
+      <ellipse cx="65" cy="82" rx="13" ry="7" transform="rotate(-35 65 82)"/>
+      <ellipse cx="88" cy="65" rx="13" ry="7" transform="rotate(-20 88 65)"/>
+      <ellipse cx="118" cy="53" rx="13" ry="7" transform="rotate(5 118 53)"/>
+      <ellipse cx="174" cy="54" rx="13" ry="7" transform="rotate(20 174 54)"/>
+      <ellipse cx="205" cy="69" rx="13" ry="7" transform="rotate(35 205 69)"/>
+      <ellipse cx="225" cy="95" rx="13" ry="7" transform="rotate(55 225 95)"/>
+      <ellipse cx="233" cy="135" rx="13" ry="7" transform="rotate(90 233 135)"/>
+      <ellipse cx="215" cy="174" rx="13" ry="7" transform="rotate(135 215 174)"/>
+      <ellipse cx="184" cy="203" rx="13" ry="7" transform="rotate(150 184 203)"/>
+      <ellipse cx="145" cy="210" rx="13" ry="7" transform="rotate(180 145 210)"/>
+      <ellipse cx="105" cy="201" rx="13" ry="7" transform="rotate(210 105 201)"/>
+      <ellipse cx="75" cy="176" rx="13" ry="7" transform="rotate(235 75 176)"/>
+      <ellipse cx="57" cy="135" rx="13" ry="7" transform="rotate(270 57 135)"/>
+    </g>
+  `;
+
+  posiciones.forEach((p, i) => {
+    const encendida = i < velas;
+
+    svg += `
+      <g>
+        <rect x="${p.x - 8}" y="${p.y - 24}"
+          width="16" height="48" rx="3"
+          fill="${p.color}" stroke="#4b3766" stroke-width="1"/>
+
+        <line x1="${p.x}" y1="${p.y - 24}"
+          x2="${p.x}" y2="${p.y - 30}"
+          stroke="#403020" stroke-width="2"/>
+
+        ${encendida ? `
+          <ellipse cx="${p.x}" cy="${p.y - 37}"
+            rx="8" ry="12" fill="#ffb629"/>
+          <ellipse cx="${p.x}" cy="${p.y - 37}"
+            rx="4" ry="7" fill="#fff3a0"/>
+        ` : ""}
+
+        <text class="rotulo"
+          x="${p.x}" y="${p.y + 43}"
+          text-anchor="middle">${p.label}</text>
+      </g>
+    `;
+  });
+
+  svg += `</svg>`;
+
+  return svg;
+}
+
+
+/* =========================================
+   ESTRELLA DE BELÉN
+   ========================================= */
+
+function crearEstrella() {
+  return `
+  <svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="brillo">
+        <stop offset="0%" stop-color="#fffde7"/>
+        <stop offset="55%" stop-color="#ffe680"/>
+        <stop offset="100%" stop-color="#e6ae22"/>
+      </radialGradient>
+    </defs>
+
+    <circle cx="150" cy="125" r="95" fill="#fff8d5" opacity="0.5"/>
+
+    <path d="M150 25
+      L174 101
+      L250 125
+      L174 149
+      L150 225
+      L126 149
+      L50 125
+      L126 101 Z"
+      fill="url(#brillo)" stroke="#d6a11c" stroke-width="3"/>
+
+    <path d="M150 52
+      L164 111
+      L223 125
+      L164 139
+      L150 198
+      L136 139
+      L77 125
+      L136 111 Z"
+      fill="#fff5bb" opacity="0.7"/>
+  </svg>`;
+}
+
+
+/* =========================================
+   CRUZ
+   ========================================= */
+
+function crearCruz() {
+  return `
+  <svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg">
+    <rect x="132" y="35" width="36" height="190"
+      rx="3" fill="#79552d"/>
+    <rect x="65" y="85" width="170" height="34"
+      rx="3" fill="#79552d"/>
+    <path d="M135 38 L150 20 L165 38"
+      fill="#9b7545"/>
+  </svg>`;
+}
+
+
+/* =========================================
+   SEPULCRO VACÍO
+   ========================================= */
+
+function crearSepulcro() {
+  return `
+  <svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg">
+    <rect x="30" y="30" width="240" height="200"
+      rx="12" fill="#e5e0d5"/>
+
+    <path d="M70 210 V95
+      Q150 15 230 95
+      V210 Z"
+      fill="#b9b1a2" stroke="#81796b" stroke-width="5"/>
+
+    <path d="M95 210 V120
+      Q150 65 205 120
+      V210 Z"
+      fill="#393a37"/>
+
+    <ellipse cx="190" cy="205" rx="52" ry="22"
+      fill="#c6beb0" stroke="#8d8577" stroke-width="4"/>
+
+    <path d="M108 170 L165 150 L185 190 L130 205 Z"
+      fill="#f3efe7"/>
+  </svg>`;
+}
+
+
+/* =========================================
+   CARGAR Y FORMATEAR ARCHIVOS DE TEXTO
+   ========================================= */
+
+function escaparHTML(texto) {
+  return texto
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;");
+}
+
+function formatearTexto(texto) {
+  texto = escaparHTML(texto);
+
+  texto = texto.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
+  texto = texto.replace(/\*(.*?)\*/g, "<em>$1</em>");
+
+  const bloques = texto.split(/\n\s*\n/);
+
+  return bloques.map(bloque => {
+    bloque = bloque.trim();
+
+    if (!bloque) return "";
+
+    bloque = bloque.replace(/\n/g, "<br>");
+
+    return "<p>" + bloque + "</p>";
+  }).join("");
+}
+
+async function cargarTexto(nombreArchivo, idElemento) {
+  const elemento = document.getElementById(idElemento);
+
+  try {
+    const respuesta = await fetch(
+      nombreArchivo + "?v=" + Date.now()
+    );
+
+    if (!respuesta.ok) {
+      throw new Error("Archivo no encontrado");
+    }
+
+    const texto = await respuesta.text();
+
+    if (!texto.trim()) {
+      elemento.innerHTML = "";
+      return;
+    }
+
+    elemento.innerHTML = formatearTexto(texto);
+
+  } catch (error) {
+    elemento.innerHTML =
+      "<p>No hay información disponible.</p>";
+
+    console.warn("Error al cargar " + nombreArchivo, error);
+  }
+}
+
+
+/* =========================================
+   FECHA
+   ========================================= */
+
+function mostrarFecha() {
+  const fecha = new Date();
+
+  const opciones = {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  };
+
+  document.getElementById("fecha").textContent =
+    "Última actualización de la página: " +
+    fecha.toLocaleDateString("es-ES", opciones);
+}
+
+
+/* =========================================
+   INICIO
+   ========================================= */
+
+async function iniciarPagina() {
+  await cargarConfiguracion();
+
+  await Promise.all([
+    cargarTexto("horarios.txt", "horarios"),
+    cargarTexto("lecturas.txt", "lecturas"),
+    cargarTexto("aviso1.txt", "aviso1"),
+    cargarTexto("aviso2.txt", "aviso2"),
+    cargarTexto("aviso3.txt", "aviso3")
+  ]);
+
+  mostrarFecha();
+}
+
+iniciarPagina();
+</script>
+
+</body>
+</html>
