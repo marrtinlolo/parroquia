@@ -17,4 +17,4 @@ SUBTITULO=733:3
 DIBUJO=1
 
 # VELAS: número de velas encendidas (de 0 a 4)
-VELAS=3
+VELAS=2
