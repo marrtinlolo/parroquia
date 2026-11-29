@@ -1,10 +1,10 @@
 
 # COLOR: 1 verde, 2 morado, 3 blanco/gris, 4 rojo, 5 rosa
-COLOR=4
+COLOR=1
 
 # Título y subtítulo: se puede escribir cualquier texto
-TITULO=p7h
-SUBTITULO=I)h
+TITULO=22
+SUBTITULO=76
 
 # DIBUJO:
 # 0 ninguno
