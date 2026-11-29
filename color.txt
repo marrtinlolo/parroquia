@@ -14,7 +14,7 @@ SUBTITULO=I)h
 # 4 sepulcro vacío
 # 5 paloma del Espíritu Santo
 # 6 medalla Milagrosa
-DIBUJO=4
+DIBUJO=0
 
 # VELAS: número de velas encendidas (de 0 a 4)
 VELAS=4
