@@ -10,14 +10,14 @@
 # 4 = Rojo
 # 5 = Rosa
 
-COLOR=2
+COLOR=4
 
 
 # TITULO PRINCIPAL (puedes escribir lo que quieras)
-TITULO=Avisos parroquiales
+TITULO=Avisos parroq
 
 # SUBTITULO (texto completamente libre)
-SUBTITULO=II Domingo de Adviento
+SUBTITULO=II Dode Adviento
 
 
 # ==========================================
@@ -33,7 +33,7 @@ SUBTITULO=II Domingo de Adviento
 # 6 = Medalla Milagrosa clasica
 
 
-DIBUJO=1
+DIBUJO=2
 
 
 # NUMERO DE VELAS ENCENDIDAS
