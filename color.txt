@@ -1,0 +1,14 @@
+# COLOR: 1 verde, 2 morado, 3 blanco, 4 rojo, 5 rosa
+COLOR=2
+
+# Título principal (texto libre)
+TITULO=Avisos parroquiales
+
+# Subtítulo (texto libre, cualquier texto)
+SUBTITULO=II Domingo de Adviento
+
+# DIBUJO: 0 ninguno, 1 corona de Adviento, 2 cruz sencilla
+DIBUJO=1
+
+# Número de velas encendidas (0, 1, 2, 3 o 4)
+VELAS=2
