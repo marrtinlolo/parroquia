@@ -1,14 +1,47 @@
-# COLOR: 1 verde, 2 morado, 3 blanco, 4 rojo, 5 rosa
+
+# ==========================================
+# CONFIGURACION DE LA PAGINA PARROQUIAL
+# ==========================================
+
+# COLOR DE LA PAGINA:
+# 1 = Verde
+# 2 = Morado
+# 3 = Blanco y gris
+# 4 = Rojo
+# 5 = Rosa
+
 COLOR=2
 
-# Título principal (texto libre)
+
+# TITULO PRINCIPAL (puedes escribir lo que quieras)
 TITULO=Avisos parroquiales
 
-# Subtítulo (texto libre, cualquier texto)
+# SUBTITULO (texto completamente libre)
 SUBTITULO=II Domingo de Adviento
 
-# DIBUJO: 0 ninguno, 1 corona de Adviento, 2 cruz sencilla
+
+# ==========================================
+# SELECCION DEL DIBUJO
+# ==========================================
+
+# 0 = Ningun dibujo
+# 1 = Corona de Adviento con cuatro velas
+# 2 = Estrella de Belen
+# 3 = Cruz sencilla
+# 4 = Sepulcro vacio de la Resurreccion
+# 5 = Paloma del Espiritu Santo
+# 6 = Medalla Milagrosa clasica
+
+
 DIBUJO=1
 
-# Número de velas encendidas (0, 1, 2, 3 o 4)
+
+# NUMERO DE VELAS ENCENDIDAS
+# Solo se utiliza cuando DIBUJO=1
+# 0 = Ninguna encendida
+# 1 = Primera vela
+# 2 = Dos velas
+# 3 = Tres velas
+# 4 = Las cuatro velas
+
 VELAS=2
