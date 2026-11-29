@@ -1,10 +1,10 @@
 
 # COLOR: 1 verde, 2 morado, 3 blanco/gris, 4 rojo, 5 rosa
-COLOR=3
+COLOR=4
 
 # Título y subtítulo: se puede escribir cualquier texto
-TITULO=22
-SUBTITULO=76
+TITULO=22))
+SUBTITULO=76€€)
 
 # DIBUJO:
 # 0 ninguno
@@ -14,7 +14,7 @@ SUBTITULO=76
 # 4 sepulcro vacío
 # 5 paloma del Espíritu Santo
 # 6 medalla Milagrosa
-DIBUJO=6
+DIBUJO=5
 
 # VELAS: número de velas encendidas (de 0 a 4)
 VELAS=4
