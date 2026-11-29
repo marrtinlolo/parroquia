@@ -3,8 +3,8 @@
 COLOR=4
 
 # Título y subtítulo: se puede escribir cualquier texto
-TITULO=p7
-SUBTITULO=I)
+TITULO=p7h
+SUBTITULO=I)h
 
 # DIBUJO:
 # 0 ninguno
@@ -17,4 +17,4 @@ SUBTITULO=I)
 DIBUJO=1
 
 # VELAS: número de velas encendidas (de 0 a 4)
-VELAS=1
+VELAS=4
