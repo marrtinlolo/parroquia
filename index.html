@@ -539,9 +539,9 @@
 
         const propietario = window.location.hostname.split(".")[0];
 
-        const repositorio = window.location.hostname.endsWith(".github.io")
-          ? propietario + ".github.io"
-          : partes[0];
+        const repositorio = partes.length > 0
+          ? partes[0]
+          : propietario + ".github.io";
 
         if (!repositorio) {
           throw new Error("No se pudo identificar el repositorio");
