@@ -1,6 +1,6 @@
 
 # COLOR: 1 verde, 2 morado, 3 rojo, 4 amarillo palido
-COLOR=1
+COLOR=3
 
 # TITULO PRINCIPAL Y SUBTITULO
 TITULO=Parroquia
