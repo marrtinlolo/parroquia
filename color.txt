@@ -1,74 +1,89 @@
-==========================================
+=================================
 
-CONFIGURACION DE LA PAGINA PARROQUIAL
+CONFIGURACION DE LA PAGINA
 
-==========================================
+=================================
 
 COLORES:
 
-1 = VERDE
+1 = Verde
 
-2 = MORADO
+2 = Morado
 
-3 = BLANCO
+3 = Blanco / Gris
 
-4 = ROJO
+4 = Rojo
 
-5 = ROSA
+5 = Rosa
 
-FOTOGRAFIA:
+COLOR=1
 
-0 = SIN FOTOGRAFIA
+CORONA DE ADVIENTO:
 
-1 = FOTO foto1.jpg
+0 = Oculta
 
-2 = FOTO foto2.jpg
+1 = Visible
 
-3 = FOTO foto3.jpg
+CORONA=0
 
-4 = FOTO foto4.jpg
+VELAS ENCENDIDAS:
 
-5 = FOTO foto5.jpg
+0 = Ninguna
 
-6 = FOTO foto6.jpg
+1 = Primera
 
-7 = FOTO foto7.jpg
+2 = Dos primeras
 
-8 = FOTO foto8.jpg
+3 = Tres primeras
 
-9 = FOTO foto9.jpg
+4 = Las cuatro
 
-10 = FOTO foto10.jpg
+VELAS=0
 
-TITULOS:
+=================================
 
-Puedes escribir libremente los textos.
+FOTOGRAFIA
 
-TITULO = Titulo principal
+=================================
 
-SUBTITULO = Subtitulo
+0 = Ninguna
 
-SECCION1 = Titulo ventana horarios
+1 = paloma.png
 
-SECCION2 = Titulo ventana lecturas
+2 = estrella.png
 
-SECCION3 = Titulo aviso uno
+3 = resucitado.png
 
-SECCION4 = Titulo aviso dos
+4 = virgen.png
 
-SECCION5 = Titulo aviso tres
+5 = cruz.png
 
-==========================================
+6 = vela1.png
 
-CONFIGURACION ACTUAL
+7 = vela2.png
 
-==========================================
+8 = vela3.png
 
-COLOR=2
+9 = vela4.png
+
+10 = libre5.png
+
 FOTO=1
+
+=================================
+
+TITULO Y SUBTITULO
+
+=================================
 
 TITULO=Avisos parroquia
 SUBTITULO=Prádena
+
+=================================
+
+TITULOS DE LAS CINCO SECCIONES
+
+=================================
 
 SECCION1=Horarios, misa
 SECCION2=Lecturas
