@@ -1,20 +1,26 @@
 
-# COLOR: 1 verde, 2 morado, 3 blanco/gris, 4 rojo, 5 rosa
-COLOR=2
+# COLOR: 1 verde, 2 morado, 3 rojo, 4 amarillo palido
+COLOR=1
 
-# Título y subtítulo: se puede escribir cualquier texto
-TITULO=22))4433
-SUBTITULO=733:3
+# TITULO PRINCIPAL Y SUBTITULO
+TITULO=Parroquia
+SUBTITULO=Información parroquial
 
-# DIBUJO:
-# 0 ninguno
-# 1 corona de Adviento
-# 2 estrella de Belén
-# 3 cruz
-# 4 sepulcro vacío
-# 5 paloma del Espíritu Santo
-# 6 medalla Milagrosa
-DIBUJO=1
+# FOTO ENCIMA DE LAS CINCO VENTANAS
+# Opciones: ninguna, paloma, jesus, virgen, cruz, vela1, vela2, vela3, vela4, estrella
+FOTO=paloma
 
-# VELAS: número de velas encendidas (de 0 a 4)
-VELAS=1
+# TITULOS DE LAS CINCO VENTANAS
+TITULO1=Horarios
+TITULO2=Lecturas
+TITULO3=Avisos parroquiales
+TITULO4=Avisos
+TITULO5=Información
+
+# IMAGEN DE CADA VENTANA
+# Opciones: ninguna, paloma, jesus, virgen, cruz, vela1, vela2, vela3, vela4, estrella
+IMAGEN1=ninguna
+IMAGEN2=estrella
+IMAGEN3=virgen
+IMAGEN4=cruz
+IMAGEN5=paloma
