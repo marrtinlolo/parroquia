@@ -16,7 +16,7 @@ COLORES:
 
 5 = Rosa
 
-COLOR=4
+COLOR=3
 
 CORONA DE ADVIENTO:
 
@@ -24,7 +24,7 @@ CORONA DE ADVIENTO:
 
 1 = Visible
 
-CORONA=1
+CORONA=0
 
 VELAS ENCENDIDAS:
 
@@ -38,7 +38,7 @@ VELAS ENCENDIDAS:
 
 4 = Las cuatro
 
-VELAS=2
+VELAS=0
 
 =================================
 
@@ -68,7 +68,7 @@ FOTOGRAFIA
 
 10 = libre5.png
 
-FOTO=0
+FOTO=4
 
 =================================
 
@@ -76,8 +76,8 @@ TITULO Y SUBTITULO
 
 =================================
 
-TITULO=Avi
-SUBTITULO=Práde
+TITULO=Avi9
+SUBTITULO=Práde67
 
 =================================
 
@@ -85,9 +85,9 @@ TITULOS DE LAS CINCO SECCIONES
 
 =================================
 
-SECCION1=Horarios, misa
-SECCION2=Lecturas
-SECCION3=Aviso uno
-SECCION4=Aviso dos
-SECCION5=Aviso tres
+SECCION1=Horarios, misa&&
+SECCION2=Lecturas56
+SECCION3=Aviso uno66
+SECCION4=Aviso dos)€
+SECCION5=Aviso tres58
 
