@@ -68,7 +68,7 @@ FOTOGRAFIA
 
 10 = libre5.png
 
-FOTO=6
+FOTO=7
 
 =================================
 
