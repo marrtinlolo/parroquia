@@ -6,9 +6,9 @@ COLOR=1
 TITULO=Parroquia
 SUBTITULO=Información parroquial
 
-# FOTO ENCIMA DE LAS CINCO VENTANAS
+# FOTO PRINCIPAL
 # Opciones: ninguna, paloma, jesus, virgen, cruz, vela1, vela2, vela3, vela4, estrella
-FOTO=ninguna
+FOTO=paloma
 
 # TITULOS DE LAS CINCO VENTANAS
 TITULO1=Horarios
@@ -17,10 +17,3 @@ TITULO3=Avisos parroquiales
 TITULO4=Avisos
 TITULO5=Información
 
-# IMAGEN DE CADA VENTANA
-# Opciones: ninguna, paloma, jesus, virgen, cruz, vela1, vela2, vela3, vela4, estrella
-IMAGEN1=ninguna
-IMAGEN2=estrella
-IMAGEN3=virgen
-IMAGEN4=cruz
-IMAGEN5=paloma
