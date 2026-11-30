@@ -8,7 +8,7 @@ SUBTITULO=Información parroquial
 
 # FOTO ENCIMA DE LAS CINCO VENTANAS
 # Opciones: ninguna, paloma, jesus, virgen, cruz, vela1, vela2, vela3, vela4, estrella
-FOTO=paloma
+FOTO=ninguna
 
 # TITULOS DE LAS CINCO VENTANAS
 TITULO1=Horarios
