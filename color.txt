@@ -10,13 +10,13 @@ COLORES:
 
 2 = Morado
 
-3 = Blanco / Gris
+3 = amarillo
 
 4 = Rojo
 
 5 = Rosa
 
-COLOR=2
+COLOR=3
 
 CORONA DE ADVIENTO:
 
