@@ -313,7 +313,7 @@ function actualizarTamanoLetra() {
     tamanoLetra <= 6;
 
   document.getElementById("aumentarLetra").disabled =
-    tamanoLetra >= 22;
+    tamanoLetra >= 26;
 }
 
 /* DISMINUIR DE DOS EN DOS */
@@ -336,7 +336,7 @@ document.getElementById("aumentarLetra").addEventListener(
   "click",
   function() {
 
-    if (tamanoLetra < 22) {
+    if (tamanoLetra < 26) {
       tamanoLetra += 2;
       actualizarTamanoLetra();
     }
