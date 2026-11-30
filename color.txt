@@ -16,7 +16,7 @@ COLORES:
 
 5 = Rosa
 
-COLOR=1
+COLOR=4
 
 CORONA DE ADVIENTO:
 
@@ -24,7 +24,7 @@ CORONA DE ADVIENTO:
 
 1 = Visible
 
-CORONA=0
+CORONA=1
 
 VELAS ENCENDIDAS:
 
@@ -38,7 +38,7 @@ VELAS ENCENDIDAS:
 
 4 = Las cuatro
 
-VELAS=0
+VELAS=2
 
 =================================
 
@@ -68,7 +68,7 @@ FOTOGRAFIA
 
 10 = libre5.png
 
-FOTO=1
+FOTO=0
 
 =================================
 
@@ -76,8 +76,8 @@ TITULO Y SUBTITULO
 
 =================================
 
-TITULO=Avisos parroquia
-SUBTITULO=Prádena
+TITULO=Avi
+SUBTITULO=Práde
 
 =================================
 
