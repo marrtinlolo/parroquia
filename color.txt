@@ -16,7 +16,7 @@ COLORES:
 
 5 = Rosa
 
-COLOR=1
+COLOR=2
 
 CORONA DE ADVIENTO:
 
@@ -24,7 +24,7 @@ CORONA DE ADVIENTO:
 
 1 = Visible
 
-CORONA=1
+CORONA=0
 
 VELAS ENCENDIDAS:
 
@@ -38,7 +38,7 @@ VELAS ENCENDIDAS:
 
 4 = Las cuatro
 
-VELAS=3
+VELAS=0
 
 =================================
 
@@ -68,7 +68,7 @@ FOTOGRAFIA
 
 10 = libre5.png
 
-FOTO=0
+FOTO=2
 
 =================================
 
