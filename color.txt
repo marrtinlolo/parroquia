@@ -25,6 +25,10 @@ CORONA=0
 VELAS=0
 
 # NUMERO DE VENTANAS: de 1 a 15
+#si quieres más modifica esta línea
+#const cantidad = Math.max(1, Math.min(15, parseInt(config.NUM_VENTANAS || config.NUM_SECCIONES || "5", 10)))
+#el número 15 por el número que quieras de ventanas index
+#y añádelas abajo
 NUM_VENTANAS=8
 
 # VENTANA 1
