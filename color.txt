@@ -57,7 +57,7 @@ ARCHIVO6=noticias.txt
 
 # VENTANA 7
 SECCION7=Información
-ARCHIVO7=informacion.txt
+ARCHIVO7=Informacion.txt
 
 SECCION8=pi
-ARCHIVO8=yh
+ARCHIVO8=yh.txt
