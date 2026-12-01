@@ -8,15 +8,15 @@ CONFIGURACION DE LA PAGINA
 
 
 # COLOR: 1 verde, 2 morado, 3 amarillo, 4 rojo, 5 rosa
-COLOR=1
+COLOR=2
 
 # TITULO Y SUBTITULO
-TITULO=Avisos parroquia
-SUBTITULO=Prádena
+TITULO=Avisos parroq
+SUBTITULO=Práde
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
 # 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
-FOTO=1
+FOTO=2
 
 # CORONA: 0 no mostrar, 1 mostrar
 CORONA=0
@@ -25,7 +25,7 @@ CORONA=0
 VELAS=0
 
 # NUMERO DE VENTANAS: de 1 a 15
-NUM_VENTANAS=7
+NUM_VENTANAS=8
 
 # VENTANA 1
 SECCION1=Horarios, misa
@@ -54,3 +54,6 @@ ARCHIVO6=noticias.txt
 # VENTANA 7
 SECCION7=Información
 ARCHIVO7=informacion.txt
+
+SECCION8=pi
+ARCHIVO8=yh
