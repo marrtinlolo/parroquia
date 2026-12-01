@@ -8,7 +8,7 @@ CONFIGURACION DE LA PAGINA
 
 
 # COLOR: 1 verde, 2 morado, 3 amarillo, 4 rojo, 5 rosa
-COLOR=2
+COLOR=3
 
 # TITULO Y SUBTITULO
 TITULO=Avisos parroq
@@ -16,13 +16,13 @@ SUBTITULO=Práde
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
 # 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
-FOTO=2
+FOTO=3
 
 # CORONA: 0 no mostrar, 1 mostrar
-CORONA=0
+CORONA=1
 
 # VELAS: de 0 a 4
-VELAS=0
+VELAS=1
 
 # NUMERO DE VENTANAS: de 1 a 15
 #si quieres más modifica esta línea
