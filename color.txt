@@ -4,90 +4,53 @@ CONFIGURACION DE LA PAGINA
 
 =================================
 
-COLORES:
 
-1 = Verde
 
-2 = Morado
 
-3 = amarillo
+# COLOR: 1 verde, 2 morado, 3 amarillo, 4 rojo, 5 rosa
+COLOR=1
 
-4 = Rojo
+# TITULO Y SUBTITULO
+TITULO=Avisos parroquia
+SUBTITULO=Prádena
 
-5 = Rosa
+# FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
+# 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
+FOTO=1
 
-COLOR=3
-
-CORONA DE ADVIENTO:
-
-0 = Oculta
-
-1 = Visible
-
+# CORONA: 0 no mostrar, 1 mostrar
 CORONA=0
 
-VELAS ENCENDIDAS:
-
-0 = Ninguna
-
-1 = Primera
-
-2 = Dos primeras
-
-3 = Tres primeras
-
-4 = Las cuatro
-
+# VELAS: de 0 a 4
 VELAS=0
 
-=================================
+# NUMERO DE VENTANAS: de 1 a 15
+NUM_VENTANAS=7
 
-FOTOGRAFIA
+# VENTANA 1
+SECCION1=Horarios, misa
+ARCHIVO1=aviso1.txt
 
-=================================
+# VENTANA 2
+SECCION2=Lecturas
+ARCHIVO2=horarios.txt
 
-0 = Ninguna
+# VENTANA 3
+SECCION3=Aviso uno
+ARCHIVO3=lecturas.txt
 
-1 = paloma.png
+# VENTANA 4
+SECCION4=Aviso dos
+ARCHIVO4=aviso2.txt
 
-2 = estrella.png
+# VENTANA 5
+SECCION5=Aviso tres
+ARCHIVO5=aviso3.txt
 
-3 = resucitado.png
+# VENTANA 6
+SECCION6=Noticias
+ARCHIVO6=noticias.txt
 
-4 = virgen.png
-
-5 = cruz.png
-
-6 = vela1.png
-
-7 = vela2.png
-
-8 = vela3.png
-
-9 = vela4.png
-
-10 = libre5.png
-
-FOTO=7
-
-=================================
-
-TITULO Y SUBTITULO
-
-=================================
-
-TITULO=Avi9
-SUBTITULO=Práde67
-
-=================================
-
-TITULOS DE LAS CINCO SECCIONES
-
-=================================
-
-SECCION1=Horarios, misa&&
-SECCION2=Lecturas56
-SECCION3=Aviso uno66
-SECCION4=Aviso dos)€
-SECCION5=Aviso tres58
-
+# VENTANA 7
+SECCION7=Información
+ARCHIVO7=informacion.txt
